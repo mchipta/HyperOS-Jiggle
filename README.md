@@ -1,6 +1,10 @@
+# HyperOS Jiggle — icon animation for Home editing
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Jiggle cover"></p>
 
-# HyperOS Jiggle — icon animation for Home editing
+## English
 
 Icons gently wiggle only in Home screen edit mode. The grid and icon placement do not change.
 
@@ -26,8 +30,9 @@ Icons gently wiggle only in Home screen edit mode. The grid and icon placement d
 
 **Rollback:** Disable this module in LSPosed and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Значки покачиваются только при редактировании рабочего стола. Сетка и расположение значков не меняются.
 
@@ -40,8 +45,6 @@ Icons gently wiggle only in Home screen edit mode. The grid and icon placement d
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
