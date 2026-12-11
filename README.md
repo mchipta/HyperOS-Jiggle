@@ -1,39 +1,40 @@
-![HyperOS-Jiggle · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Jiggle cover"></p>
 
-# HyperOS-Jiggle
+# HyperOS Jiggle — icon animation for Home editing
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Jiggle/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+Icons gently wiggle only in Home screen edit mode. The grid and icon placement do not change.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Jiggle?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Jiggle/stargazers)
 
-> Покачивание значков в стиле iOS при редактировании рабочего стола.
+**[Download APK](https://github.com/mchipta/HyperOS-Jiggle/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Визуальный эффект для режима редактирования. Не меняет расположение значков.
+## Install & activate
 
-**Установка**
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Jiggle/releases/latest) as an Android app.
+2. In **LSPosed → Modules**, enable **HyperOS Jiggle** and select only `com.miui.home`.
+3. Restart the launcher. Pinch the Home screen to enter edit mode; leave edit mode to stop the animation.
 
-Установи APK, включи его в LSPosed и выбери только `com.miui.home`. Перезапусти лаунчер и открой режим редактирования рабочего стола.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Совместимость с другими лаунчерами не подтверждена.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Other builds are not confirmed.
 
-Откат: Отключи этот модуль в LSPosed и перезапусти нужный процесс или телефон.
+**Rollback:** Disable this module in LSPosed and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Значки покачиваются только при редактировании рабочего стола. Сетка и расположение значков не меняются.
 
-## English
+**Установка и активация**
 
-> An iOS-inspired icon wiggle in home-screen editing mode.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Jiggle/releases/latest) как обычное приложение.
+2. В **LSPosed → Модули** включи **HyperOS Jiggle** и отметь только `com.miui.home`.
+3. Перезапусти лаунчер. Сделай щипок на рабочем столе, чтобы войти в редактирование. При выходе анимация прекратится.
 
-A visual change for the desktop edit state. It does not change the arrangement of your icons.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. MiuiHome: `RELEASE-7.50.06.2593-09011655`. Другие сборки не подтверждены.
 
-**Installation**
+**Откат.** Отключи этот модуль в LSPosed и перезагрузи телефон.
 
-Install the APK, enable it in LSPosed, and select only `com.miui.home`. Restart the launcher and enter home-screen edit mode.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0, MiuiHome RELEASE-7.50.06.2593-09011655. Other launcher builds are not confirmed.
-
-Rollback: Disable this module in LSPosed and restart the affected process or reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
