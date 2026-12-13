@@ -12,7 +12,7 @@ Icons gently wiggle only in Home screen edit mode. The grid and icon placement d
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Jiggle?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Jiggle/stargazers)
 
-**[Download APK](https://github.com/mchipta/HyperOS-Jiggle/releases/latest)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download APK](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13)** · LSPosed · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
 ## Preview
 
@@ -22,7 +22,7 @@ Icons gently wiggle only in Home screen edit mode. The grid and icon placement d
 
 ## Install & activate
 
-1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Jiggle/releases/latest) as an Android app.
+1. Install the **APK** from [Release assets](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) as an Android app.
 2. In **LSPosed → Modules**, enable **HyperOS Jiggle** and select only `com.miui.home`.
 3. Restart the launcher. Pinch the Home screen to enter edit mode; leave edit mode to stop the animation.
 
@@ -38,7 +38,7 @@ Icons gently wiggle only in Home screen edit mode. The grid and icon placement d
 
 **Установка и активация**
 
-1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Jiggle/releases/latest) как обычное приложение.
+1. Установи **APK** из [Assets релиза](https://github.com/mchipta/HyperOS-Mod-Atlas/releases/tag/ru-2026.12.13) как обычное приложение.
 2. В **LSPosed → Модули** включи **HyperOS Jiggle** и отметь только `com.miui.home`.
 3. Перезапусти лаунчер. Сделай щипок на рабочем столе, чтобы войти в редактирование. При выходе анимация прекратится.
 
